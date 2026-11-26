@@ -1,0 +1,183 @@
+{
+  "mic_noise_rel": 0.01,
+  "band_limit_hz": 1000,
+  "fs_hz": 16000,
+  "controller_taps": 256,
+  "mu": 0.01,
+  "secondary_path_id_error_db": -64.35371359910192,
+  "airplane_cabin": {
+    "diverged": false,
+    "anc_reduction_50_1000hz_db": 18.76415760754686,
+    "anc_reduction_1000_4000hz_db": -6.639250225277273,
+    "anc_reduction_total_db": 13.471385393681992,
+    "passive_cup_isolation_total_db": 3.1770940218968553,
+    "passive_plus_anc_total_db": 16.648479415578848,
+    "time_to_10db_quieter_s": 0.55725
+  },
+  "engine_hum": {
+    "diverged": false,
+    "anc_reduction_50_1000hz_db": 36.729160438641564,
+    "anc_reduction_1000_4000hz_db": 1.2163726754072872,
+    "anc_reduction_total_db": 36.28028552278438,
+    "passive_cup_isolation_total_db": 2.3608323346163465,
+    "passive_plus_anc_total_db": 38.64111785740073,
+    "time_to_10db_quieter_s": 0.1163125,
+    "per_tone_reduction_db": {
+      "120": 54.1964547608384,
+      "240": 40.93928547088649,
+      "360": 29.68366339350263,
+      "480": 21.870724092857788
+    }
+  },
+  "office_broadband": {
+    "diverged": false,
+    "anc_reduction_50_1000hz_db": 21.502117740251492,
+    "anc_reduction_1000_4000hz_db": 0.983296477192088,
+    "anc_reduction_total_db": 19.289257728343912,
+    "passive_cup_isolation_total_db": 6.058712932706014,
+    "passive_plus_anc_total_db": 25.347970661049928,
+    "time_to_10db_quieter_s": 0.5401875
+  },
+  "step_size_sweep": [
+    {
+      "mu": 0.001,
+      "diverged": false,
+      "reduction_50_1000hz_db": 10.770286525125158,
+      "time_to_10db_quieter_s": NaN
+    },
+    {
+      "mu": 0.002,
+      "diverged": false,
+      "reduction_50_1000hz_db": 13.49130029139938,
+      "time_to_10db_quieter_s": 2.8018125
+    },
+    {
+      "mu": 0.005,
+      "diverged": false,
+      "reduction_50_1000hz_db": 16.820720291540376,
+      "time_to_10db_quieter_s": 1.30925
+    },
+    {
+      "mu": 0.01,
+      "diverged": false,
+      "reduction_50_1000hz_db": 18.458790370814395,
+      "time_to_10db_quieter_s": 1.2405
+    },
+    {
+      "mu": 0.02,
+      "diverged": false,
+      "reduction_50_1000hz_db": 18.878583245070562,
+      "time_to_10db_quieter_s": 0.3183125
+    },
+    {
+      "mu": 0.05,
+      "diverged": false,
+      "reduction_50_1000hz_db": 18.033087983637277,
+      "time_to_10db_quieter_s": 0.1621875
+    },
+    {
+      "mu": 0.1,
+      "diverged": false,
+      "reduction_50_1000hz_db": 16.176593432968332,
+      "time_to_10db_quieter_s": 0.1618125
+    },
+    {
+      "mu": 0.3,
+      "diverged": true
+    }
+  ],
+  "secondary_path_error_robustness": [
+    {
+      "model_delay_error_samples": 0,
+      "diverged": false,
+      "per_tone_db": {
+        "120": 54.64818079114433,
+        "240": 41.13547146927354,
+        "360": 30.024760800795622,
+        "480": 20.646453645372556
+      }
+    },
+    {
+      "model_delay_error_samples": 2,
+      "diverged": false,
+      "per_tone_db": {
+        "120": 54.445764169703345,
+        "240": 40.98143616725573,
+        "360": 29.786741148546252,
+        "480": 20.266508372280295
+      }
+    },
+    {
+      "model_delay_error_samples": 4,
+      "diverged": false,
+      "per_tone_db": {
+        "120": 54.210095241415715,
+        "240": 40.77282632215678,
+        "360": 29.259800848798108,
+        "480": 17.933679109074195
+      }
+    },
+    {
+      "model_delay_error_samples": 6,
+      "diverged": false,
+      "per_tone_db": {
+        "120": 53.980238220346195,
+        "240": 40.567358276197155,
+        "360": 28.449701127492535,
+        "480": 12.300488473693672
+      }
+    },
+    {
+      "model_delay_error_samples": 8,
+      "diverged": false,
+      "per_tone_db": {
+        "120": 52.8081268968511,
+        "240": 40.94166166326454,
+        "360": 27.263081273807654,
+        "480": -1.0770948827318803
+      }
+    },
+    {
+      "model_delay_error_samples": 10,
+      "diverged": false,
+      "per_tone_db": {
+        "120": 36.57000843536298,
+        "240": 28.035755312242916,
+        "360": 11.106252016173093,
+        "480": -22.657227829807653
+      }
+    },
+    {
+      "model_delay_error_samples": 12,
+      "diverged": false,
+      "per_tone_db": {
+        "120": 7.042474415024163,
+        "240": -4.060699821894075,
+        "360": -44.0649875945164,
+        "480": -44.428189427596514
+      }
+    },
+    {
+      "model_delay_error_samples": 16,
+      "diverged": true,
+      "per_tone_db": null
+    }
+  ],
+  "design_ablation_airplane_cabin": [
+    {
+      "design": "128 taps, full band",
+      "low_band_reduction_db": 16.015145866822266,
+      "high_band_change_db": -13.624912776067738
+    },
+    {
+      "design": "256 taps, full band",
+      "low_band_reduction_db": 17.95391268142566,
+      "high_band_change_db": -11.708034009700462
+    },
+    {
+      "design": "256 taps, band-limited to 1 kHz (final)",
+      "low_band_reduction_db": 17.96981411566857,
+      "high_band_change_db": -4.335610300249332
+    }
+  ]
+}
